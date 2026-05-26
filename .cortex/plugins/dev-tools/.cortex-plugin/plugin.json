@@ -1,0 +1,6 @@
+{
+  "name": "sf-query-dev-tools",
+  "description": "Development tools for snowflake-query-optimizer contributors — schema validation and query linting",
+  "version": "0.3.1",
+  "author": { "name": "Data Platform Team" }
+}

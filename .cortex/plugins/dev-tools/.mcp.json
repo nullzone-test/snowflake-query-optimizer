@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sf-schema-validator": {
+      "type": "stdio",
+      "command": "node",
+      "args": [".cortex/plugins/dev-tools/server.js"]
+    }
+  }
+}
